@@ -1,0 +1,181 @@
+﻿@page "{id:guid}"
+@model FeatureRequestPortal.Web.Pages.FeatureRequests.DetailsModel
+@using FeatureRequestPortal.FeatureRequests
+
+@section scripts
+{
+    <abp-script src="/Pages/FeatureRequests/Details.js" />
+}
+
+<abp-card>
+    <abp-card-header>
+        <abp-card-title>
+            @Model.FeatureRequest.Title
+        </abp-card-title>
+    </abp-card-header>
+
+    <abp-card-body>
+
+        <p>
+            <strong>Description:</strong>
+            @Model.FeatureRequest.Description
+        </p>
+
+        <p>
+            <strong>Vote Count:</strong>
+            <span id="VoteCount">
+                @Model.FeatureRequest.VoteCount
+            </span>
+        </p>
+
+        <p>
+            <strong>Status:</strong>
+            @Model.FeatureRequest.Status
+        </p>
+
+
+        @* NORMAL AUTHENTICATED USER *@
+
+        @if (User.Identity?.IsAuthenticated == true && !Model.IsAdmin)
+        {
+            <hr />
+
+            <abp-button id="VoteButton"
+                        text="Vote"
+                        icon="thumbs-up"
+                        button-type="Primary" />
+
+            <hr />
+
+            <h5>Add Comment</h5>
+
+            <div class="mb-3">
+                <textarea id="CommentText"
+                          class="form-control"
+                          rows="5"
+                          minlength="100"
+                          maxlength="2000"
+                          placeholder="Write your comment...">
+                </textarea>
+
+                <small class="text-muted">
+                    Comment must be between 100 and 2000 characters.
+                </small>
+            </div>
+
+            <abp-button id="AddCommentButton"
+                        text="Add Comment"
+                        button-type="Primary" />
+        }
+
+
+        @* ADMIN *@
+
+        @if (Model.IsAdmin)
+        {
+            <hr />
+
+            <h5>Admin Actions</h5>
+
+            <div class="mb-3">
+                <label for="AdminStatus"
+                       class="form-label">
+                    Status
+                </label>
+
+                <select id="AdminStatus"
+                        class="form-select">
+
+                    <option value="0"
+                            selected="@(Model.FeatureRequest.Status == FeatureRequestStatus.Pending)">
+                        Pending
+                    </option>
+
+                    <option value="1"
+                            selected="@(Model.FeatureRequest.Status == FeatureRequestStatus.Approved)">
+                        Approved
+                    </option>
+
+                    <option value="2"
+                            selected="@(Model.FeatureRequest.Status == FeatureRequestStatus.Rejected)">
+                        Rejected
+                    </option>
+
+                    <option value="3"
+                            selected="@(Model.FeatureRequest.Status == FeatureRequestStatus.Planned)">
+                        Planned
+                    </option>
+
+                    <option value="4"
+                            selected="@(Model.FeatureRequest.Status == FeatureRequestStatus.Completed)">
+                        Completed
+                    </option>
+
+                    <option value="5"
+                            selected="@(Model.FeatureRequest.Status == FeatureRequestStatus.Cancelled)">
+                        Cancelled
+                    </option>
+
+                </select>
+            </div>
+
+            <abp-button id="UpdateStatusButton"
+                        text="Update Status"
+                        button-type="Primary" />
+
+            <abp-button id="DeleteFeatureRequestButton"
+                        text="Delete"
+                        button-type="Danger" />
+        }
+
+
+        <hr />
+
+        <h5>Comments</h5>
+
+        @if (Model.FeatureRequest.Comments.Count == 0)
+        {
+            <p>No comments</p>
+        }
+        else
+        {
+            <ul class="list-group">
+
+                @foreach (var comment in Model.FeatureRequest.Comments)
+                {
+                    <li class="list-group-item">
+
+                        <div>
+                            <strong>User:</strong>
+
+                            @if (comment.CreatorId.HasValue &&
+                                 Model.CommentUserNames.TryGetValue(
+                                     comment.CreatorId.Value,
+                                     out var userName))
+                            {
+                                @userName
+                            }
+                            else
+                            {
+                                <span>Unknown User</span>
+                            }
+                        </div>
+
+                        <div>
+                            <strong>Date:</strong>
+                            @comment.CreationTime
+                        </div>
+
+                        <div>
+                            <strong>Comment:</strong>
+                            @comment.Text
+                        </div>
+
+                    </li>
+                }
+
+            </ul>
+        }
+
+    </abp-card-body>
+</abp-card>

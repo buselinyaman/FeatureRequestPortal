@@ -22,10 +22,15 @@ namespace FeatureRequestPortal.FeatureRequests
             UpdateFeatureRequestDto>,        // Update input
         IFeatureRequestAppService
     {
+        private readonly FeatureRequestManager _featureRequestManager;
+
         public FeatureRequestAppService(
-            IRepository<FeatureRequest, Guid> repository)
+            IRepository<FeatureRequest, Guid> repository,
+            FeatureRequestManager featureRequestManager)
             : base(repository)
         {
+            _featureRequestManager = featureRequestManager;
+
             DeletePolicyName = FeatureRequestPortalPermissions.Delete;
         }
 
@@ -33,7 +38,7 @@ namespace FeatureRequestPortal.FeatureRequests
         public override async Task<FeatureRequestDetailDto> CreateAsync(CreateFeatureRequestDto input)
 
         {
-            var featureRequest = new FeatureRequest
+            var featureRequest = await _featureRequestManager.CreateAsync
                 (
                 GuidGenerator.Create(),
                 input.Title,

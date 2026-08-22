@@ -69,7 +69,7 @@ namespace FeatureRequestPortal.FeatureRequests
 
             if (alreadyVoted)
             {
-                throw new BusinessException("Already Voted");
+                throw new BusinessException("FeatureRequestPortal:AlreadyVoted");
             }
 
             _votes.Add(new Vote(voteId, Id));

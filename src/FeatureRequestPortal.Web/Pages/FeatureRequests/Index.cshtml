@@ -1,0 +1,55 @@
+﻿@page
+@using Microsoft.AspNetCore.Authorization
+@model FeatureRequestPortal.Web.Pages.FeatureRequests.IndexModel
+
+@section styles
+{
+    <abp-style src="/Pages/FeatureRequests/Index.css" />
+}
+
+@section scripts
+{
+    <abp-script src="/Pages/FeatureRequests/Index.js" />
+}
+
+<abp-card>
+    <abp-card-header>
+        <abp-row>
+            <abp-column size-md="_6">
+                <abp-card-title>Feature Requests</abp-card-title>
+            </abp-column>
+
+            <abp-column size-md="_6" class="text-end">
+                @if (User.Identity?.IsAuthenticated == true)
+                {
+                    <abp-button id="NewFeatureRequestButton"
+                                text="New Feature Request"
+                                icon="plus"
+                                button-type="Primary" />
+                }
+            </abp-column>
+        </abp-row>
+    </abp-card-header>
+
+    <abp-card-body>
+
+        <abp-row class="mb-3">
+            <abp-column size-md="_4">
+                <select id="StatusFilter" class="form-select">
+                    <option value="">All Statuses</option>
+                    <option value="0">Pending</option>
+                    <option value="1">Approved</option>
+                    <option value="2">Rejected</option>
+                    <option value="3">Planned</option>
+                    <option value="4">Completed</option>
+                    <option value="5">Cancelled</option>
+                </select>
+            </abp-column>
+        </abp-row>
+
+        <abp-table striped-rows="true"
+                   id="FeatureRequestsTable">
+        </abp-table>
+
+    </abp-card-body>
+</abp-card>

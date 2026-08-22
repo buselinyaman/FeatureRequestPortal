@@ -30,6 +30,18 @@ public class FeatureRequestPortalMenuContributor : IMenuContributor
                 order: 1
             )
         );
+
+        //FeatureRequests
+        context.Menu.AddItem(
+           new ApplicationMenuItem(
+               "FeatureRequestPortal.FeatureRequests",
+               "Feature Requests",
+                "/FeatureRequests",
+                icon: "fa fa-list",
+                order: 2
+           )
+       );
+
         //Administration
         var administration = context.Menu.GetAdministration();
         administration.Order = 6;
