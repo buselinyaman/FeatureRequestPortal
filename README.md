@@ -449,16 +449,14 @@ olabileceğini artık daha erken kontrol ediyorum.
 
 10) Ekran Görüntüleri
 
-Anonymous Feature Request listesi. Yalnızca Approved kayıtların göründüğü ekran.
-
 <figure>
 <img src="anonymous-feature-request-list.png"
 alt="Anonymous Feature Request listesi" />
 <figcaption aria-hidden="true">Anonymous Feature Request
 listesi</figcaption>
 </figure>
+
 ------------------------------------------------------------
-Authenticated kullanıcı liste ekranı. New Feature Request butonu, Status filtresi ve liste.
 
 <figure>
 <img src="authenticated-feature-request-list.png"
@@ -466,18 +464,16 @@ alt="Authenticated kullanıcı liste ekranı" />
 <figcaption aria-hidden="true">Authenticated kullanıcı liste
 ekranı</figcaption>
 </figure>
-------------------------------------------------------------
 
-New Feature Request modalı. Title ve Description alanları.
+------------------------------------------------------------
 
 <figure>
 <img src="new-feature-request-modal.png"
 alt="New Feature Request modalı" />
 <figcaption aria-hidden="true">New Feature Request modalı</figcaption>
 </figure>
-------------------------------------------------------------
 
-Normal kullanıcı Details ekranı. Başlık, açıklama, Vote Count, Vote butonu ve Comment alanı. Yorumların kullanıcı adı, tarih ve yorum metni ile gösterildiği bölüm.
+------------------------------------------------------------
 
 <figure>
 <img src="user-details-and-comments.png"
@@ -485,17 +481,15 @@ alt="Normal kullanıcı Details ekranı" />
 <figcaption aria-hidden="true">Normal kullanıcı Details
 ekranı</figcaption>
 </figure>
-------------------------------------------------------------
 
-Admin Details ekranı. Status update ve delete işlemleri.
+------------------------------------------------------------
 
 <figure>
 <img src="admin-details.png" alt="Admin Details ekranı" />
 <figcaption aria-hidden="true">Admin Details ekranı</figcaption>
 </figure>
-------------------------------------------------------------
 
-Status filtresi uygulanmış liste ekranı
+------------------------------------------------------------
 
 <figure>
 <img src="status-filter.png"
@@ -948,8 +942,6 @@ frontend error.
 
 10) Screenshots
 
-Anonymous Feature Request List. Only Approved records are visible.
-
 <figure>
 <img src="anonymous-feature-request-list.png"
 alt="Anonymous Feature Request List" />
@@ -959,10 +951,6 @@ List</figcaption>
 
 ------------------------------------------------------------
 
-Authenticated User List
-
-The New Feature Request button, Status filter, and list are visible.
-
 <figure>
 <img src="authenticated-feature-request-list.png"
 alt="Authenticated User List" />
@@ -970,8 +958,6 @@ alt="Authenticated User List" />
 </figure>
 
 ------------------------------------------------------------
-
-New Feature Request Modal. Title and Description fields.
 
 <figure>
 <img src="new-feature-request-modal.png"
@@ -981,8 +967,6 @@ alt="New Feature Request Modal" />
 
 ------------------------------------------------------------
 
-Normal User Details Page. Title, description, Vote Count, Vote button, and Comment field. Comments are displayed with username, date, and comment text.
-
 <figure>
 <img src="user-details-and-comments.png"
 alt="Normal User Details Page" />
@@ -991,16 +975,12 @@ alt="Normal User Details Page" />
 
 ------------------------------------------------------------
 
-Admin Details Page. Status update and delete operations.
-
 <figure>
 <img src="admin-details.png" alt="Admin Details Page" />
 <figcaption aria-hidden="true">Admin Details Page</figcaption>
 </figure>
 
 ------------------------------------------------------------
-
-List with Status Filter Applied
 
 <figure>
 <img src="status-filter.png"
