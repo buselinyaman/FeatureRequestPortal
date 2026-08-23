@@ -454,7 +454,7 @@ Anonymous Feature Request listesi
 Yalnızca Approved kayıtların göründüğü ekran.
 
 <figure>
-<img src="screenshots/anonymous-feature-request-list.png"
+<img src="anonymous-feature-request-list.png"
 alt="Anonymous Feature Request listesi" />
 <figcaption aria-hidden="true">Anonymous Feature Request
 listesi</figcaption>
@@ -465,7 +465,7 @@ Authenticated kullanıcı liste ekranı
 New Feature Request butonu, Status filtresi ve liste.
 
 <figure>
-<img src="screenshots/authenticated-feature-request-list.png"
+<img src="sauthenticated-feature-request-list.png"
 alt="Authenticated kullanıcı liste ekranı" />
 <figcaption aria-hidden="true">Authenticated kullanıcı liste
 ekranı</figcaption>
@@ -477,7 +477,7 @@ New Feature Request modalı
 Title ve Description alanları.
 
 <figure>
-<img src="screenshots/new-feature-request-modal.png"
+<img src="new-feature-request-modal.png"
 alt="New Feature Request modalı" />
 <figcaption aria-hidden="true">New Feature Request modalı</figcaption>
 </figure>
@@ -489,7 +489,7 @@ Başlık, açıklama, Vote Count, Vote butonu ve Comment alanı. Yorumların
 kullanıcı adı, tarih ve yorum metni ile gösterildiği bölüm.
 
 <figure>
-<img src="screenshots/user-details-and-comments.png"
+<img src="user-details-and-comments.png"
 alt="Normal kullanıcı Details ekranı" />
 <figcaption aria-hidden="true">Normal kullanıcı Details
 ekranı</figcaption>
@@ -501,7 +501,7 @@ Admin Details ekranı
 Status update ve delete işlemleri.
 
 <figure>
-<img src="screenshots/admin-details.png" alt="Admin Details ekranı" />
+<img src="admin-details.png" alt="Admin Details ekranı" />
 <figcaption aria-hidden="true">Admin Details ekranı</figcaption>
 </figure>
 ------------------------------------------------------------
@@ -509,7 +509,7 @@ Status update ve delete işlemleri.
 Status filtresi uygulanmış liste ekranı
 
 <figure>
-<img src="screenshots/status-filter.png"
+<img src="status-filter.png"
 alt="Status filtresi uygulanmış liste ekranı" />
 <figcaption aria-hidden="true">Status filtresi uygulanmış liste
 ekranı</figcaption>
@@ -964,7 +964,7 @@ Anonymous Feature Request List
 Only Approved records are visible.
 
 <figure>
-<img src="screenshots/anonymous-feature-request-list.png"
+<img src="anonymous-feature-request-list.png"
 alt="Anonymous Feature Request List" />
 <figcaption aria-hidden="true">Anonymous Feature Request
 List</figcaption>
@@ -977,7 +977,7 @@ Authenticated User List
 The New Feature Request button, Status filter, and list are visible.
 
 <figure>
-<img src="screenshots/authenticated-feature-request-list.png"
+<img src="authenticated-feature-request-list.png"
 alt="Authenticated User List" />
 <figcaption aria-hidden="true">Authenticated User List</figcaption>
 </figure>
@@ -989,7 +989,7 @@ New Feature Request Modal
 Title and Description fields.
 
 <figure>
-<img src="screenshots/new-feature-request-modal.png"
+<img src="new-feature-request-modal.png"
 alt="New Feature Request Modal" />
 <figcaption aria-hidden="true">New Feature Request Modal</figcaption>
 </figure>
@@ -1002,7 +1002,7 @@ Title, description, Vote Count, Vote button, and Comment field. Comments
 are displayed with username, date, and comment text.
 
 <figure>
-<img src="screenshots/user-details-and-comments.png"
+<img src="user-details-and-comments.png"
 alt="Normal User Details Page" />
 <figcaption aria-hidden="true">Normal User Details Page</figcaption>
 </figure>
@@ -1014,7 +1014,7 @@ Admin Details Page
 Status update and delete operations.
 
 <figure>
-<img src="screenshots/admin-details.png" alt="Admin Details Page" />
+<img src="admin-details.png" alt="Admin Details Page" />
 <figcaption aria-hidden="true">Admin Details Page</figcaption>
 </figure>
 
@@ -1023,7 +1023,7 @@ Status update and delete operations.
 List with Status Filter Applied
 
 <figure>
-<img src="screenshots/status-filter.png"
+<img src="status-filter.png"
 alt="List with Status Filter Applied" />
 <figcaption aria-hidden="true">List with Status Filter
 Applied</figcaption>
