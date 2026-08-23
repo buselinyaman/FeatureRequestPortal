@@ -449,9 +449,7 @@ olabileceğini artık daha erken kontrol ediyorum.
 
 10) Ekran Görüntüleri
 
-Anonymous Feature Request listesi
-
-Yalnızca Approved kayıtların göründüğü ekran.
+Anonymous Feature Request listesi. Yalnızca Approved kayıtların göründüğü ekran.
 
 <figure>
 <img src="anonymous-feature-request-list.png"
@@ -460,21 +458,17 @@ alt="Anonymous Feature Request listesi" />
 listesi</figcaption>
 </figure>
 ------------------------------------------------------------
-Authenticated kullanıcı liste ekranı
-
-New Feature Request butonu, Status filtresi ve liste.
+Authenticated kullanıcı liste ekranı. New Feature Request butonu, Status filtresi ve liste.
 
 <figure>
-<img src="sauthenticated-feature-request-list.png"
+<img src="authenticated-feature-request-list.png"
 alt="Authenticated kullanıcı liste ekranı" />
 <figcaption aria-hidden="true">Authenticated kullanıcı liste
 ekranı</figcaption>
 </figure>
 ------------------------------------------------------------
 
-New Feature Request modalı
-
-Title ve Description alanları.
+New Feature Request modalı. Title ve Description alanları.
 
 <figure>
 <img src="new-feature-request-modal.png"
@@ -483,10 +477,7 @@ alt="New Feature Request modalı" />
 </figure>
 ------------------------------------------------------------
 
-Normal kullanıcı Details ekranı
-
-Başlık, açıklama, Vote Count, Vote butonu ve Comment alanı. Yorumların
-kullanıcı adı, tarih ve yorum metni ile gösterildiği bölüm.
+Normal kullanıcı Details ekranı. Başlık, açıklama, Vote Count, Vote butonu ve Comment alanı. Yorumların kullanıcı adı, tarih ve yorum metni ile gösterildiği bölüm.
 
 <figure>
 <img src="user-details-and-comments.png"
@@ -496,9 +487,7 @@ ekranı</figcaption>
 </figure>
 ------------------------------------------------------------
 
-Admin Details ekranı
-
-Status update ve delete işlemleri.
+Admin Details ekranı. Status update ve delete işlemleri.
 
 <figure>
 <img src="admin-details.png" alt="Admin Details ekranı" />
@@ -959,9 +948,7 @@ frontend error.
 
 10) Screenshots
 
-Anonymous Feature Request List
-
-Only Approved records are visible.
+Anonymous Feature Request List. Only Approved records are visible.
 
 <figure>
 <img src="anonymous-feature-request-list.png"
@@ -984,9 +971,7 @@ alt="Authenticated User List" />
 
 ------------------------------------------------------------
 
-New Feature Request Modal
-
-Title and Description fields.
+New Feature Request Modal. Title and Description fields.
 
 <figure>
 <img src="new-feature-request-modal.png"
@@ -996,10 +981,7 @@ alt="New Feature Request Modal" />
 
 ------------------------------------------------------------
 
-Normal User Details Page
-
-Title, description, Vote Count, Vote button, and Comment field. Comments
-are displayed with username, date, and comment text.
+Normal User Details Page. Title, description, Vote Count, Vote button, and Comment field. Comments are displayed with username, date, and comment text.
 
 <figure>
 <img src="user-details-and-comments.png"
@@ -1009,9 +991,7 @@ alt="Normal User Details Page" />
 
 ------------------------------------------------------------
 
-Admin Details Page
-
-Status update and delete operations.
+Admin Details Page. Status update and delete operations.
 
 <figure>
 <img src="admin-details.png" alt="Admin Details Page" />
