@@ -32,20 +32,25 @@
     </abp-card-header>
 
     <abp-card-body>
+        @if (User.Identity?.IsAuthenticated == true)
+        {
 
-        <abp-row class="mb-3">
-            <abp-column size-md="_4">
-                <select id="StatusFilter" class="form-select">
-                    <option value="">All Statuses</option>
-                    <option value="0">Pending</option>
-                    <option value="1">Approved</option>
-                    <option value="2">Rejected</option>
-                    <option value="3">Planned</option>
-                    <option value="4">Completed</option>
-                    <option value="5">Cancelled</option>
-                </select>
-            </abp-column>
-        </abp-row>
+                    
+                
+            <abp-row class="mb-3">
+                <abp-column size-md="_4">
+                    <select id="StatusFilter" class="form-select">
+                        <option value="">All Statuses</option>
+                        <option value="0">Pending</option>
+                        <option value="1">Approved</option>
+                        <option value="2">Rejected</option>
+                        <option value="3">Planned</option>
+                        <option value="4">Completed</option>
+                        <option value="5">Cancelled</option>
+                    </select>
+                </abp-column>
+            </abp-row>
+        }                        
 
         <abp-table striped-rows="true"
                    id="FeatureRequestsTable">

@@ -12,6 +12,7 @@
             serverSide: true,
             paging: true,
             pageLength: 15,
+            lengthChange: false,
             searching: false,
             scrollX: true,
 

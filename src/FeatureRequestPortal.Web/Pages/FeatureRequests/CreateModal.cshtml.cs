@@ -11,7 +11,7 @@ namespace FeatureRequestPortal.Web.Pages.FeatureRequests;
 public class CreateModalModel : FeatureRequestPortalPageModel
 {
     [BindProperty]
-    public CreateFeatureRequestViewModel FeatureRequest { get; set; }
+    public CreateFeatureRequestViewModel FeatureRequest { get; set; } = null!;
 
     private readonly IFeatureRequestAppService _featureRequestAppService;
 

@@ -9,9 +9,9 @@ namespace FeatureRequestPortal.FeatureRequests
     // FeatureRequest is a Aggregate Root
     public class FeatureRequest:AuditedAggregateRoot<Guid>, ISoftDelete
     {
-        
+
         //Don't need to add Id property manually bc AuditedAggregateRoot<Guid> adds it automatically
-        public string Title { get; private set; }
+        public string Title { get; private set; } = null!;
         public string? Description { get; private set; }
         public FeatureRequestStatus Status { get; private set; }
         public int VoteCount { get; private set; }

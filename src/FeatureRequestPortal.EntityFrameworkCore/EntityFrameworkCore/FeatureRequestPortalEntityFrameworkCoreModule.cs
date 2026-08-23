@@ -47,9 +47,15 @@ public class FeatureRequestPortalEntityFrameworkCoreModule : AbpModule
     {
         context.Services.AddAbpDbContext<FeatureRequestPortalDbContext>(options =>
         {
-                /* Remove "includeAllEntities: true" to create
-                 * default repositories only for aggregate roots */
-            options.AddDefaultRepositories(includeAllEntities: true);
+            /* Remove "includeAllEntities: true" to create
+             * default repositories only for aggregate roots */
+            options.AddDefaultRepositories();
+
+            // This line also provides repositories for child entities, but we don't want this because
+            // the repositories provided for child entities can be used to bypass our business rules
+            // in FeatureRequest. Instead, we can use a single repository for all 3 entities because
+            // there is one base entity.
+            //options.AddDefaultRepositories(includeAllEntities: true); 
         });
 
 

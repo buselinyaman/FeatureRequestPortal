@@ -37,11 +37,5 @@ namespace FeatureRequestPortal.FeatureRequests
                 minLength: FeatureRequestConst.MinCommentLength
             );
         }
-
-        //It is for Changing Comment
-        public void ChangeText(string text) 
-        {
-            SetText(Text);
-        }
     }
 }
