@@ -28,7 +28,7 @@ için yalnızca bir kez oy verebiliyor.
 - JavaScript
 - DataTables Library
 
-3) Projede Gerçekleştirdiğim Temel Özellikler
+3) Projedeki Temel Özellikler
 
 - Feature Request kayıtları Title, Vote Count ve Status bilgileriyle
 listelendi.
